@@ -1,1 +1,3 @@
 Welcome to the SPECFEM 3D Geotech wiki!
+
+SPECFEM 3D Geotech is an open-source, parallel and cross-platform geotechnical engineering application. This software was originally developed for slope stability analysis and simulation of multistage excavation. Main features include surface loading, water table, gravity loading, and pseudostatic earthquake loading. The software is parallelized based on MPI and domain decomposition.
