@@ -5,13 +5,15 @@ SPECFEM 3D Geotech is an open-source, parallel and cross-platform geotechnical e
 # CITATION
 
 
-Body Text
+## Body Text
 
 We use SPECFEM3D GEOTECH 1.2.0 ( Gharti et al., 2012a; Gharti et al., 2012b; Gharti et al., 2017) published under the GPL3 license.
-Cite code as
+
+## Cite code as
 
 Gharti, H.N.; Komatitsch, D.; Langer, L.; Martin, R.; Oye, V.; Tromp, J.; Vaaland, U.; Yan, Z. (2017), SPECFEM 3D Geotech: an open-source, parallel and cross-platform geotechnical engineering application, doi: 10.5281/zenodo.820154, url: https://doi.org/10.5281/zenodo.820154
-Primary References
+
+## Primary References
 
 Gharti, H.N.; Komatitsch, D.; Oye, V.; Martin, R.; Tromp, J. (2012a), Application of an elastoplastic spectral-element method to 3D slope stability analysis, International Journal for Numerical Methods in Engineering, 91 (1) , 1-26, doi: 10.1002/nme.3374, url: http://doi.wiley.com/10.1002/nme.3374
 
